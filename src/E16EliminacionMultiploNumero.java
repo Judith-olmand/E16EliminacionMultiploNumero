@@ -34,7 +34,5 @@ public class E16EliminacionMultiploNumero {
         for (int numero : numeros) {
             System.out.print(numero + " ");
         }
-
-
     }
 }
